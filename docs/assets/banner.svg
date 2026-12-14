@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Scanned · By Nexlink Solutions">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e1b4b"/>
+      <stop offset="60%" stop-color="#312e81"/>
+      <stop offset="100%" stop-color="#09090b"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="88%" cy="22%" r="45%">
+      <stop offset="0%" stop-color="#6366f1" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#6366f1" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#ffffff" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="300" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="300" rx="18" fill="url(#grid)"/>
+  <rect width="1200" height="300" rx="18" fill="url(#glow)"/>
+  <rect x="64" y="48" width="56" height="5" rx="2.5" fill="#6366f1"/>
+  <text x="132" y="55" fill="#c7d2fe" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="600" letter-spacing="3">HARRYMOFOKA / SCANNED---BY-NEXLINK-SOLUTIONS</text>
+  <text x="64" y="142" fill="#ffffff" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="54" font-weight="800" letter-spacing="-1">Scanned · By Nexlink Solutions</text>
+  <text x="64" y="186" fill="#c7d2fe" fill-opacity="0.92" font-family="system-ui, -apple-system, sans-serif" font-size="20">Digital Business Cards, NFC/QR Contact Sharing &amp; Profile Studio</text>
+  <g transform="translate(64, 224)">
+    <rect x="0" y="0" width="108" height="34" rx="17" fill="#c7d2fe" fill-opacity="0.12" stroke="#c7d2fe" stroke-opacity="0.35"/>
+    <text x="54" y="22" text-anchor="middle" fill="#c7d2fe" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="600">Next.js</text>
+    <rect x="120" y="0" width="108" height="34" rx="17" fill="#c7d2fe" fill-opacity="0.12" stroke="#c7d2fe" stroke-opacity="0.35"/>
+    <text x="174" y="22" text-anchor="middle" fill="#c7d2fe" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="600">React</text>
+    <rect x="240" y="0" width="142" height="34" rx="17" fill="#c7d2fe" fill-opacity="0.12" stroke="#c7d2fe" stroke-opacity="0.35"/>
+    <text x="311" y="22" text-anchor="middle" fill="#c7d2fe" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="600">Tailwind CSS</text>
+    <rect x="394" y="0" width="142" height="34" rx="17" fill="#c7d2fe" fill-opacity="0.12" stroke="#c7d2fe" stroke-opacity="0.35"/>
+    <text x="465" y="22" text-anchor="middle" fill="#c7d2fe" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="600">vCard Export</text>
+    <rect x="548" y="0" width="115" height="34" rx="17" fill="#c7d2fe" fill-opacity="0.12" stroke="#c7d2fe" stroke-opacity="0.35"/>
+    <text x="605" y="22" text-anchor="middle" fill="#c7d2fe" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="600">Node Test</text>
+  </g>
+</svg>

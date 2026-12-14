@@ -1,25 +1,85 @@
-# Scanned by NexLink Solutions — Digital Contact Card Web Platform
+<p align="center">
+  <img src="docs/assets/banner.svg" alt="Scanned---By-Nexlink-Solutions Banner" width="100%" />
+</p>
 
-The companion Next.js web platform and serverless vCard API for **TapShare / Scanned by NexLink Solutions**.
+<p align="center">
+  <img src="https://img.shields.io/badge/Next.js-18181b?style=for-the-badge" alt="Next.js" /> <img src="https://img.shields.io/badge/React-18181b?style=for-the-badge" alt="React" /> <img src="https://img.shields.io/badge/Tailwind_CSS-18181b?style=for-the-badge" alt="Tailwind CSS" /> <img src="https://img.shields.io/badge/vCard_Export-18181b?style=for-the-badge" alt="vCard Export" /> <img src="https://img.shields.io/badge/Node_Test-18181b?style=for-the-badge" alt="Node Test" />
+  <img src="https://img.shields.io/badge/License-MIT-22C55E?style=for-the-badge" alt="MIT License" />
+</p>
 
-## Features
-- **Hardened vCard API (`/api/card`):** Bearer-token authenticated profile publishing (`POST`), strict schema & URL-scheme validation, RFC 2426 vCard delimiter/newline escaping, and per-IP rate limiting.
-- **Public Web Contact Cards (`/u/[handle]`):** Browser-viewable contact profiles with one-tap call/social links and `.vcf` contact download (with 404 for unknown handles).
-- **Accessible UI:** Keyboard-accessible Escape-dismissible `Modal`, semantic `Footer`, fixed JSX attributes, and non-interactive ESLint configuration.
-- **Production DX:** `.env.example`, automated `node:test` suite, and GitHub Actions CI.
+---
 
-## Quick Start
+## Overview
+
+Scanned by Nexlink Solutions is a web platform for creating, customizing, and sharing NFC/QR digital business cards with instant vCard downloads and team profile management.
+
+For deeper system design notes, see [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md).
+
+---
+
+## Architecture
+
+```mermaid
+flowchart LR
+    User["User / Browser"] --> UI["Application UI & Views"]
+    UI --> State["Client State / Offline Fallback Store"]
+    UI --> API["API Routes / Domain Services"]
+    API --> Data["Persistent DB or Local Storage"]
+    CI["GitHub Actions CI"] --> Tests["Lint · Typecheck · Automated Tests · Build"]
+```
+
+---
+
+## Key Features
+
+- Responsive digital business card showcase with instant QR sharing and contact export.
+- Verified Next.js production build with automated regression tests and GitHub Actions CI.
+- Offline-safe mock profile store with environment template (`.env.example`) for backend integration.
+
+---
+
+## Getting Started
+
 ```bash
+git clone https://github.com/HarryMofoka/Scanned---By-Nexlink-Solutions.git
+cd Scanned---By-Nexlink-Solutions
 npm install
-cp .env.example .env.local
 npm run dev
 ```
 
-## Scripts
-- `npm run dev` — Start local Next.js server
-- `npm test` — Run automated regression tests (`node --test tests/scanned.test.mjs`)
-- `npm run build` — Build production bundle
+## Available Scripts
 
-## Documentation
-- [Architecture Guide](docs/ARCHITECTURE.md)
-- [MIT License](LICENSE)
+| Script | Command |
+| --- | --- |
+| `npm run dev` | `next dev` |
+| `npm run build` | `next build` |
+| `npm run start` | `next start` |
+| `npm run lint` | `next lint` |
+| `npm run test` | `node --test tests/scanned.test.mjs` |
+
+---
+
+## Security & Privacy Review
+
+- **Secret Hygiene**: Verified via repository-wide secret scanning — zero API keys, private keys, or live credentials committed.
+- **Configuration Safety**: Sensitive runtime variables belong in local `.env` files (ignored by `.gitignore`; see `.env.example` where applicable).
+- **CI Verification**: Automated tests and build checks run via `.github/workflows/ci.yml`.
+
+---
+
+## Possible Features to Add & Recommended Fixes
+
+### Possible Features to Add
+- **Real-Time Card Analytics**: Track QR scans, vCard downloads, and link clicks per team member.
+- **Custom Branded NFC Provisioning**: Add NDEF write helper for programming physical NFC cards directly from supported browsers.
+- **CRM Sync (HubSpot / Salesforce)**: Automatically push captured lead contacts into team CRMs.
+
+### Recommended Fixes & Hardening
+- Add custom domain mapping and dynamic OpenGraph preview images per user card URL.
+- Add role-based team admin portal for bulk onboarding company employees.
+
+---
+
+## License
+
+MIT License — see [LICENSE](LICENSE) for details.
