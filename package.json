@@ -6,7 +6,8 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "next lint"
+    "lint": "next lint",
+    "test": "node --test tests/scanned.test.mjs"
   },
   "dependencies": {
     "@upstash/redis": "^1.38.2",
