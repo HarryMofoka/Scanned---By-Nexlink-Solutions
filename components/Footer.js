@@ -22,7 +22,7 @@ export default function Footer() {
           <Link href="/terms">Terms</Link>
           <Link href="/support">Support</Link>
           <Link href="/about">About</Link>
-          <a href="#">© 2026 Scanned by Nexlink Solutions</a>
+          <span>© 2026 Scanned by Nexlink Solutions</span>
         </div>
       </footer>
     </div>
