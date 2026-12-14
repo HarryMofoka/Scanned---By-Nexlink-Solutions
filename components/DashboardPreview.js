@@ -455,7 +455,7 @@ export default function DashboardPreview() {
                   <div className="card-item" onClick={() => handleCopy('QR View in Sandton')}>
                     <div className="card-item-top"><span className="tag green">Scan</span><div className="card-avatar" style={{ background: '#e8480f' }}></div></div>
                     <div className="card-title">Card viewed via QR</div>
-                    <div className="card-meta"><span class="with-icon">Today, 14:32</span><span>Sandton</span></div>
+                    <div className="card-meta"><span className="with-icon">Today, 14:32</span><span>Sandton</span></div>
                     <div className="card-foot"><span>Mobile</span></div>
                   </div>
 
